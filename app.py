@@ -309,10 +309,10 @@ if uploaded is not None:
 with st.expander("About this model and its limits"):
     st.markdown(
         """
-- **Model:** MobileNetV3-Large (transfer learning), trained with PyTorch on a small public image dataset.
-- **Classes:** PE, PET, PP, PS and PVC only. Every photo is forced into one of these five, so non-plastic objects or other plastics (for example ABS) still get a prediction.
-- **Test result:** about 90% accuracy on 166 held-out images (macro-F1 0.88). The test set is small, so treat this as approximate.
-- **Training photos** are mostly product shots and phone photos, so results on very different photos may be worse.
-- **Identifying plastic from a photo is unreliable.** If the item has a resin code, trust the code over this tool.
+- **Model:** MobileNetV3-Large, trained with PyTorch on a small public image dataset.
+- **Classes:** PE, PET, PP, PS and PVC only. Every photo is forced into one of these five, so non-plastic objects or other plastics still get a prediction.
+- **Test result:** about 90% accuracy on 166 held-out images. The test set is small, so treat this as approximate.
+- **Training photos** are mostly product shots and phone photos, so results on very different photos may be slightly inaccurate.
+- **Identifying plastic from a photo is unreliable.** If the item has a resin code, use that.
 """
     )
